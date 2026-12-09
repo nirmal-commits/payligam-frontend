@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in – Tidewell</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="aside">
+    <a class="logo" href="index.html"><i></i>Tidewell</a>
+    <div>
+      <h2>Pick up where you left off.</h2>
+      <p>Your projects, notes and teammates are right where you left them.</p>
+    </div>
+    <small>&copy; 2026 Tidewell</small>
+    <div class="rings" aria-hidden="true"></div>
+  </aside>
+
+  <main class="main">
+    <section class="panel">
+      <h1>Sign in</h1>
+      <p class="sub">Welcome back. Enter your details to continue.</p>
+
+      <div id="banner" class="banner" role="alert"></div>
+
+      <form id="signin-form" novalidate>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          <div class="err" id="email-err"></div>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="input">
+            <input id="password" name="password" type="password" autocomplete="current-password" required>
+            <button type="button" class="toggle" data-target="password" aria-label="Show password">Show</button>
+          </div>
+          <div class="err" id="password-err"></div>
+        </div>
+        <div class="row">
+          <label class="check"><input type="checkbox" id="remember"> Keep me signed in</label>
+          <a href="#" id="forgot">Forgot password?</a>
+        </div>
+        <button class="btn" type="submit">Sign in</button>
+      </form>
+
+      <div class="divider">or</div>
+      <button class="btn btn-ghost" type="button" id="google">Continue with Google</button>
+
+      <p class="alt">New to Tidewell? <a href="signup.html">Create an account</a></p>
+    </section>
+  </main>
+</div>
+<script src="js/auth.js"></script>
+</body>
+</html>

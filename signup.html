@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create account – Tidewell</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="aside">
+    <a class="logo" href="index.html"><i></i>Tidewell</a>
+    <div>
+      <h2>Start your first project in minutes.</h2>
+      <p>Free to try. No card needed.</p>
+    </div>
+    <small>&copy; 2026 Tidewell</small>
+    <div class="rings" aria-hidden="true"></div>
+  </aside>
+
+  <main class="main">
+    <section class="panel">
+      <h1>Create your account</h1>
+      <p class="sub">It takes less than a minute.</p>
+
+      <div id="banner" class="banner" role="alert"></div>
+
+      <form id="signup-form" novalidate>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <div class="err" id="name-err"></div>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          <div class="err" id="email-err"></div>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="input">
+            <input id="password" name="password" type="password" autocomplete="new-password" required>
+            <button type="button" class="toggle" data-target="password" aria-label="Show password">Show</button>
+          </div>
+          <div class="meter" id="meter" data-s="0" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+          <div class="hint" id="hint">Use 8+ characters with a mix of letters and numbers.</div>
+          <div class="err" id="password-err"></div>
+        </div>
+        <div class="field">
+          <label for="confirm">Confirm password</label>
+          <input id="confirm" name="confirm" type="password" autocomplete="new-password" required>
+          <div class="err" id="confirm-err"></div>
+        </div>
+        <div class="field">
+          <label class="check"><input type="checkbox" id="terms"> I agree to the <a href="#">Terms</a> and <a href="#">Privacy Policy</a></label>
+          <div class="err" id="terms-err"></div>
+        </div>
+        <button class="btn" type="submit">Create account</button>
+      </form>
+
+      <p class="alt">Already have an account? <a href="index.html">Sign in</a></p>
+    </section>
+  </main>
+</div>
+<script src="js/auth.js"></script>
+</body>
+</html>
